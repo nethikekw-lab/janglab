@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>장재석 연구실</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#fff;--ink:#152d2b;--green:#176953;--muted:#536660;--cream:#f6f5f0;--mint:#f1f5f1;--line:#d7dfd9;--fbg:#152d2b;--onfill:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:'Noto Sans KR',sans-serif;line-height:1.55;word-break:keep-all}
+h1,h2,h3,h4,p{margin:0}button{font:inherit;cursor:pointer}button:focus-visible{outline:3px solid var(--green);outline-offset:4px}
+.wrap{width:min(1120px,calc(100% - 64px));margin:auto}
+.nav{height:100px;display:flex;align-items:center;justify-content:space-between}
+.brand{border:0;background:none;padding:0;font-size:24px;font-weight:700;color:var(--ink)}
+.navlinks{display:flex;flex-wrap:wrap;gap:28px}.navlinks button{border:0;background:none;color:var(--muted);padding:0 0 10px;position:relative;font-size:15px}
+.navlinks button.active{color:var(--green);font-weight:700}.navlinks button.active:after{content:'';position:absolute;bottom:0;left:0;width:24px;height:2px;background:var(--green)}
+.cream{background:var(--cream)}.mint{background:var(--mint)}
+.label{font-family:Inter,sans-serif;color:var(--green);font-size:12px;font-weight:600;letter-spacing:.5px}
+.hero{padding:80px 0}.hero-grid{display:grid;grid-template-columns:minmax(0,740px) 1fr;gap:70px}
+.hero h1{font-size:54px;line-height:1.5;margin:24px 0}.lead{font-size:19px;color:var(--muted)}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{display:inline-block;padding:13px 26px;border:1px solid var(--green);background:var(--bg);color:var(--green);font-size:16px;font-weight:500}
+.btn.fill{background:var(--green);color:var(--onfill)}
+.focus{padding-top:52px;display:flex;flex-direction:column;gap:26px}.focus h3{font:500 18px/1.3 Inter,sans-serif}.focus p{font-size:14px;color:var(--muted);margin-top:6px}
+.section{padding:72px 0}.heading{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;margin:32px 0}
+.heading h2{font-size:32px}.heading p{color:var(--muted)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.card{border-top:1px solid var(--line);display:flex;flex-direction:column;gap:16px;padding-top:18px}
+.num{color:var(--green);font:500 14px Inter,sans-serif}.card h3{font-size:22px;line-height:1.4}.card p{font-size:16px;color:var(--muted)}
+.sm{color:var(--green);font:500 12px/1.4 Inter,sans-serif}
+.approach{padding:64px 0}.agrid{display:grid;grid-template-columns:450px minmax(0,1fr);gap:100px}
+.approach h2{font-size:36px;margin-top:18px}.approach h3{font-size:23px;margin:16px 0 20px}.approach p:not(.label){color:var(--muted);font-size:18px}
+.cta{padding:64px 0}.cta .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px}.cta h2{font-size:28px}.cta p{font-size:17px;color:var(--muted);margin-top:8px}
+.intro{padding:64px 0}.intro h1{font-size:48px;line-height:1.4;margin:24px 0}
+.area{padding:64px 0}.area-grid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:80px}
+.aid{font:400 48px/1.25 Inter,sans-serif;color:var(--green)}.atitle h2{font-size:30px;line-height:1.35;margin:16px 0}
+.atext h3{font-size:25px;margin-bottom:22px;line-height:1.4}.atext>p{font-size:18px;color:var(--muted);margin-bottom:22px}
+.topics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.topic{border-top:1px solid var(--line);padding-top:10px}
+.topic h4{font-size:16px;margin-bottom:8px}.topic p{font-size:14px;color:var(--muted)}
+.bcta{padding:56px 0}.bcta h2{font-size:30px;margin-bottom:16px}.bcta p{font-size:18px;color:var(--muted);margin-bottom:24px}
+.notice{padding:40px 0 0}.nbox{background:var(--mint);padding:22px 28px}.nbox h3{font-size:16px;color:var(--green);margin-bottom:8px}.nbox p{font-size:15px;color:var(--muted)}
+.pubs{padding:40px 0 64px}.pubs .heading{margin:0 0 24px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:50px;padding:32px 0;border-top:1px solid var(--line)}.row:last-child{border-bottom:1px solid var(--line)}
+.row h3{font-size:23px;margin-bottom:6px}.det h3{font-size:21px;line-height:1.45;margin-bottom:10px}.det p{font-size:15px;color:var(--muted)}
+.footer{background:var(--fbg);color:#c8d7cf;padding:40px 0;padding-bottom:calc(40px + env(safe-area-inset-bottom,0px))}.footer .brand{color:#fff}
+.frow{display:flex;justify-content:space-between;gap:20px;align-items:flex-start}.frow p{font-size:14px}.tag{margin-top:28px;font-size:14px}
+.mgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}.mcard{border-top:1px solid var(--line);padding-top:18px}.avatar{width:96px;height:96px;border-radius:50%;background:var(--mint);border:1px solid var(--line);margin-bottom:16px}.mcard h3{font-size:20px}.mcard p{font-size:14px;color:var(--muted);margin-top:4px}.sub{font-size:22px;margin:48px 0 24px}.sub:first-child{margin-top:0}.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.cgrid h3{font-size:24px;margin-bottom:20px}.info p{font-size:17px;color:var(--muted);margin-bottom:10px}.info strong{color:var(--ink);display:inline-block;width:72px}.join{background:var(--mint);padding:32px}.join p{font-size:16px;color:var(--muted);margin-bottom:20px}.page[hidden]{display:none!important}@media(max-width:680px){.mgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.cgrid{grid-template-columns:1fr;gap:28px}}
+@media(max-width:1050px){.hero-grid{grid-template-columns:2fr 1fr;gap:40px}.hero h1{font-size:clamp(32px,5vw,54px)}.agrid{grid-template-columns:45% 1fr;gap:40px}.area-grid{grid-template-columns:26% 1fr;gap:40px}}
+@media(max-width:680px){.wrap{width:calc(100% - 40px)}.nav{height:auto;padding:20px 0;gap:18px;flex-wrap:wrap}.navlinks{gap:22px}.navlinks button{font-size:14px}
+.hero,.section,.approach,.cta,.intro,.area,.bcta{padding:42px 0}.hero-grid,.agrid,.area-grid,.three,.topics,.row{grid-template-columns:1fr;gap:24px}
+.hero h1{font-size:clamp(28px,7vw,40px)}.lead{font-size:17px}.focus{padding-top:12px}.heading,.cta .wrap,.frow{flex-direction:column;align-items:flex-start}
+.heading h2,.bcta h2{font-size:26px}.approach h2{font-size:28px}.intro h1{font-size:34px}.row{gap:12px;padding:24px 0}.nbox{padding:18px}}
+</style></head><body>
+<header><div class="wrap nav"><button class="brand" data-go="home">장재석 연구실</button><nav class="navlinks" aria-label="주 메뉴"><button class="active" data-go="home">Home</button><button data-go="research">Research</button><button data-go="publications">Publications</button><button data-go="members">Members</button><button data-go="news">News</button><button data-go="contact">Contact</button></nav></div></header>
+<main>
+<div class="page" id="home">
+<section class="hero cream"><div class="wrap hero-grid"><div><p class="label">KYUNGWOON UNIV. &nbsp;/&nbsp; SOFTWARE &nbsp;/&nbsp; VR · COMPUTER VISION</p><h1>보고 이해하고,<br>가상현실과 잇습니다.</h1><p class="lead">카메라 영상의 시각 단서로 장면을 이해하고,<br>VR에서의 사용자 상호작용과 가상 요소의 정합을 구현합니다.</p><div class="actions"><button class="btn fill" data-go="research">연구 분야 살펴보기</button><button class="btn" data-go="publications">논문·특허 보기</button></div></div>
+<aside class="focus"><p class="label">OUR FOCUS</p><div><h3>01 &nbsp;/&nbsp; Interaction</h3><p>VR 상호작용 구현하기</p></div><div><h3>02 &nbsp;/&nbsp; Scene &amp; 3D</h3><p>공간을 실시간으로 이해하기</p></div><div><h3>03 &nbsp;/&nbsp; Evaluation</h3><p>데이터로 학습하고 검증하기</p></div></aside></div></section>
+<section class="section"><div class="wrap"><p class="label">RESEARCH AREAS</p><div class="heading"><h2>세 가지 연구, 하나의 목표</h2><p>컴퓨터비전으로 완성하는 몰입형 가상현실</p></div>
+<div class="three">
+<article class="card"><span class="num">01</span><h3>컴퓨터비전 기반 몰입형 가상현실 인터랙션 기술 연구</h3><p>사용자 및 주변 환경의 시각 정보를 컴퓨터비전으로 해석하여 가상현실에서 자연스러운 상호작용을 구현합니다.</p><span class="sm">Computer Vision–Based Immersive VR Interaction</span></article>
+<article class="card"><span class="num">02</span><h3>실시간 장면 인식 및 3차원 재구성을 위한 컴퓨터비전 연구</h3><p>VR에서 필요로 하는 공간 정보를 실시간으로 추정하기 위해 장면 인식과 3차원 재구성 방법을 고도화합니다.</p><span class="sm">Real-Time Scene Understanding &amp; 3D Reconstruction</span></article>
+<article class="card"><span class="num">03</span><h3>가상현실 환경에서의 시각 데이터 기반 상호작용 학습 및 평가 연구</h3><p>VR 상호작용을 개선하기 위해 시각 데이터와 상호작용 결과를 연계하여 학습 및 평가 체계를 구축합니다.</p><span class="sm">Vision Data–Based Interaction Learning &amp; Evaluation</span></article>
+</div></div></section>
+<section class="approach mint"><div class="wrap agrid"><div><p class="label">OUR APPROACH</p><h2>입력은 영상,<br>결과는 경험입니다.</h2></div><div><h3>실시간성과 재현성을 함께 설계합니다</h3><p>카메라 영상 기반 시각 단서를 입력으로 장면 이해와 객체 상태 추정을 수행합니다.<br>실시간 처리 관점에서 전처리와 추정 안정화를 고려하고,<br>VR 세션에서 수집한 시각 데이터와 상호작용 결과를 연계해<br>성능과 재현성을 검증하는 절차를 설계합니다.</p></div></div></section>
+<section class="cta"><div class="wrap"><div><h2>연구의 결과를 논문과 특허로 만나보세요.</h2><p>장재석 연구실의 특허 실적을 소개합니다.</p></div><button class="btn" data-go="publications">논문·특허 보기</button></div></section>
+</div>
+
+<div class="page" id="research" hidden>
+<section class="intro cream"><div class="wrap"><p class="label">RESEARCH &nbsp;/&nbsp; 연구 분야</p><h1>가상현실을 위한<br>세 가지 컴퓨터비전 연구</h1><p class="lead">시각 정보의 해석에서 공간의 재구성, 학습과 평가까지.<br>장재석 연구실은 VR 경험의 품질을 높이는 비전 기술을 연구합니다.</p></div></section>
+<section class="area"><div class="wrap area-grid"><div class="atitle"><p class="aid">01</p><h2>몰입형 VR 인터랙션</h2><p class="sm">COMPUTER VISION–BASED VR INTERACTION</p></div><div class="atext"><h3>시각 정보로 자연스러운 상호작용을 만듭니다.</h3><p>사용자 및 주변 환경의 시각 정보를 컴퓨터비전으로 해석하여 가상현실에서 자연스러운 상호작용을 구현하는 연구입니다.</p><div class="topics"><div class="topic"><h4>시각 단서 해석</h4><p>카메라 영상 기반 정보 이해</p></div><div class="topic"><h4>객체 상태 추정</h4><p>사용자와 환경의 상태 파악</p></div><div class="topic"><h4>가상 요소 정합</h4><p>현실과 가상 요소의 일치</p></div></div></div></div></section>
+<section class="area mint"><div class="wrap area-grid"><div class="atitle"><p class="aid">02</p><h2>장면 인식과 3차원 재구성</h2><p class="sm">SCENE UNDERSTANDING &amp; 3D RECONSTRUCTION</p></div><div class="atext"><h3>공간 정보를 실시간으로 추정합니다.</h3><p>VR에서 필요로 하는 공간 정보를 실시간으로 추정하기 위해 장면 인식과 3차원 재구성 방법을 고도화하는 연구입니다.</p><div class="topics"><div class="topic"><h4>장면 인식</h4><p>영상 속 장면과 객체 이해</p></div><div class="topic"><h4>3차원 재구성</h4><p>영상으로부터 공간 복원</p></div><div class="topic"><h4>추정 안정화</h4><p>실시간 처리를 위한 전처리와 안정화</p></div></div></div></div></section>
+<section class="area"><div class="wrap area-grid"><div class="atitle"><p class="aid">03</p><h2>상호작용 학습과 평가</h2><p class="sm">INTERACTION LEARNING &amp; EVALUATION</p></div><div class="atext"><h3>데이터로 개선하고, 절차로 검증합니다.</h3><p>VR 상호작용을 개선하기 위해 시각 데이터와 상호작용 결과를 연계하여 학습 및 평가 체계를 구축하는 연구입니다.</p><div class="topics"><div class="topic"><h4>시각 데이터 수집</h4><p>VR 세션에서 수집한 데이터</p></div><div class="topic"><h4>상호작용 학습</h4><p>결과와 연계한 모델 개선</p></div><div class="topic"><h4>성능·재현성 검증</h4><p>평가 절차의 설계</p></div></div></div></div></section>
+<section class="bcta cream"><div class="wrap"><h2>연구 성과가 궁금하다면</h2><p>특허와 논문 실적은 다음 페이지에서 확인할 수 있습니다.</p><button class="btn fill" data-go="publications">논문·특허 보기</button></div></section>
+</div>
+
+<div class="page" id="publications" hidden>
+<section class="intro cream"><div class="wrap"><p class="label">PUBLICATIONS &amp; PATENTS &nbsp;/&nbsp; 논문·특허</p><h1>연구의 기록</h1><p class="lead">장재석 연구실의 등록 특허와 논문 실적을 소개합니다.</p></div></section>
+<section class="pubs"><div class="wrap"><div class="heading"><h2>특허</h2><p>출원연도별 최신순</p></div>
+<article class="row"><div><h3>2015</h3><p class="sm">등록</p></div><div class="det"><h3>사용자 스타일링을 위한 증강현실 제공 장치 및 방법</h3><p>출원번호 1020150156592</p></div></article>
+<article class="row"><div><h3>2015</h3><p class="sm">등록</p></div><div class="det"><h3>하프미러에 기반한 초점 및 시점 일치화 디스플레이 장치 및 방법, 그 방법을 수행하기 위한 기록 매체</h3><p>출원번호 1020150013402</p></div></article>
+<article class="row"><div><h3>2013</h3><p class="sm">등록</p></div><div class="det"><h3>스테레오 정합을 이용한 차량의 움직임 측정 장치</h3><p>출원번호 1020130020556</p></div></article>
+</div></section>
+<section class="notice"><div class="wrap nbox"><h3>논문 정보 입력 안내</h3><p>논문 목록은 아직 입력되지 않았습니다. 제목·저자·학회 또는 저널·발표 연도와 링크를 아래 형식으로 추가해 주세요.</p></div></section>
+<section class="pubs"><div class="wrap"><div class="heading"><h2>논문</h2><p>발표 연도별 최신순</p></div>
+<article class="row"><div><h3>[발표 연도]</h3></div><div class="det"><h3>[논문 제목]</h3><p>[저자명 목록] &nbsp;·&nbsp; 장재석 연구실</p><p>[학회 또는 저널명] &nbsp;·&nbsp; [권 / 호 / 페이지]</p></div></article>
+</div></section>
+<section class="bcta mint"><div class="wrap"><h2>연구 분야가 궁금하다면</h2><p>각 분야에서 어떤 질문을 탐구하는지 자세히 알아보세요.</p><button class="btn fill" data-go="research">연구 분야 살펴보기</button></div></section>
+</div>
+<div class="page" id="members" hidden>
+<section class="intro cream"><div class="wrap"><p class="label">MEMBERS</p><h1>함께 연구하는 사람들</h1><p class="lead">장재석 연구실의 구성원을 소개합니다.</p></div></section>
+<section class="section"><div class="wrap"><h2 class="sub">지도교수</h2><div class="mgrid"><div class="mcard"><div class="avatar"></div><h3>장재석</h3><p>교수 · 경운대학교 소프트웨어학부</p><p class="sm" style="margin-top:10px">VR · Computer Vision</p></div></div>
+<h2 class="sub">대학원생</h2><div class="mgrid"><div class="mcard"><div class="avatar"></div><h3>[이름]</h3><p>[석사/박사과정]</p><p>[관심분야] · [이메일]</p></div><div class="mcard"><div class="avatar"></div><h3>[이름]</h3><p>[석사/박사과정]</p><p>[관심분야] · [이메일]</p></div></div>
+<h2 class="sub">학부연구생</h2><div class="mgrid"><div class="mcard"><div class="avatar"></div><h3>[이름]</h3><p>[학년]</p><p>[관심분야]</p></div><div class="mcard"><div class="avatar"></div><h3>[이름]</h3><p>[학년]</p><p>[관심분야]</p></div><div class="mcard"><div class="avatar"></div><h3>[이름]</h3><p>[학년]</p><p>[관심분야]</p></div></div>
+<h2 class="sub">졸업생</h2><p style="color:var(--muted)">[졸업생 이름 · 졸업 연도 · 진로를 입력하세요]</p></div></section></div>
+<div class="page" id="news" hidden>
+<section class="intro cream"><div class="wrap"><p class="label">NEWS</p><h1>연구실 소식</h1><p class="lead">논문 게재, 수상, 학회 발표 등 연구실의 소식을 전합니다.</p></div></section>
+<section class="pubs"><div class="wrap">
+<article class="row"><div><h3 style="font-size:18px">[YYYY.MM.DD]</h3><p class="sm">[분류: 논문/수상/발표]</p></div><div class="det"><h3>[소식 제목]</h3><p>[내용 한 줄 요약]</p></div></article>
+<article class="row"><div><h3 style="font-size:18px">[YYYY.MM.DD]</h3><p class="sm">[분류]</p></div><div class="det"><h3>[소식 제목]</h3><p>[내용 한 줄 요약]</p></div></article>
+<article class="row"><div><h3 style="font-size:18px">[YYYY.MM.DD]</h3><p class="sm">[분류]</p></div><div class="det"><h3>[소식 제목]</h3><p>[내용 한 줄 요약]</p></div></article>
+</div></section></div>
+<div class="page" id="contact" hidden>
+<section class="intro cream"><div class="wrap"><p class="label">CONTACT</p><h1>연구실에 문의하기</h1><p class="lead">연구 협력, 학부연구생·대학원생 지원 문의를 환영합니다.</p></div></section>
+<section class="section"><div class="wrap cgrid"><div class="info"><h3>연락처</h3><p><strong>소속</strong>경운대학교 소프트웨어학부</p><p><strong>지도교수</strong>장재석 교수</p><p><strong>위치</strong>[건물명 · 호실]</p><p><strong>이메일</strong>[이메일 주소]</p><p><strong>전화</strong>[전화번호]</p></div><div class="join"><h3>Join Us</h3><p>컴퓨터비전과 가상현실에 관심 있는 학부연구생과 대학원생을 모집합니다. [모집 대상 · 기간 · 지원 방법을 입력하세요]</p><a class="btn fill" href="https://forms.gle/여기에-구글폼-주소" target="_blank">지원 폼 열기</a></div></div></section></div>
+</main>
+<footer class="footer"><div class="wrap"><div class="frow"><button class="brand" data-go="home">장재석 연구실</button><p>경운대학교 소프트웨어학부</p></div><p class="tag">컴퓨터비전으로 가상현실의 경험을 만듭니다.</p></div></footer>
+<script>
+(function(){var pages=[].slice.call(document.querySelectorAll('.page')),nav=[].slice.call(document.querySelectorAll('.navlinks button'));
+function go(id){if(!pages.some(function(p){return p.id===id}))return;pages.forEach(function(p){p.hidden=p.id!==id});nav.forEach(function(b){var on=b.dataset.go===id;b.classList.toggle('active',on);if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});window.scrollTo(0,0)}
+document.querySelectorAll('[data-go]').forEach(function(b){b.addEventListener('click',function(){go(b.dataset.go)})});})();
+</script></body></html>
